@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.2.1",
-  "tag": "v1.2.1",
-  "published_at": "2026-12-25T11:44:01.1162590Z",
+  "version": "1.2.2",
+  "tag": "v1.2.2",
+  "published_at": "2026-12-26T00:38:07.2744598Z",
   "assets": {
-    "portable": "https://github.com/tracy115-ops/pixora-release/releases/download/v1.2.1/pixora-win64-v1.2.1.zip",
-    "installer": "https://github.com/tracy115-ops/pixora-release/releases/download/v1.2.1/Pixora-Setup-v1.2.1-x64.exe",
-    "installer_size": 24585534
+    "portable": "https://github.com/tracy115-ops/pixora-release/releases/download/v1.2.2/pixora-win64-v1.2.2.zip",
+    "installer": "https://github.com/tracy115-ops/pixora-release/releases/download/v1.2.2/Pixora-Setup-v1.2.2-x64.exe",
+    "installer_size": 24597765
   }
 }
